@@ -111,6 +111,9 @@ Each image is tested for:
 - Python packages: installation check (`pip show`) and import validation
 - R packages: loading via `library()` and special configurations (cmdstanr)
 
+4. **Grading** (`exercises-notebook`):
+- A Python submission is marked right or wrong
+
 ### Adding Tests
 
 Tests are [bats-core](https://bats-core.readthedocs.io/) files under `scripts/tests/`. `run-tests.sh` hands bats the whole directory, so a new `.bats` file runs without being wired in anywhere.

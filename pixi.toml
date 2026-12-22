@@ -39,7 +39,12 @@ r-base = ">=4.6,<5"
 asttokens = "<3"
 
 [feature.exercises.pypi-dependencies]
-pythonwhat = ">=2.3.0,<3"
+pythonwhat = ">=2.30.1,<3"
+
+[feature.exercises.pypi-options.dependency-overrides]
+# protowhat, which pythonwhat requires, pins jinja2 to 3.1.3 exactly. That release has known vulnerabilities.
+# protowhat should accept newer releases, and this override should then be removed.
+jinja2 = ">=3.1.6,<4"
 
 [feature.r.dependencies]
 
