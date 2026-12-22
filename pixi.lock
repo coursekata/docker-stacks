@@ -2215,20 +2215,20 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/webencodings-0.5.1-pyhd8ed1ab_3.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/websocket-client-1.9.2-pyh5ded981_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/zipp-4.1.0-pyhcf101f3_0.conda
-      - pypi: https://files.pythonhosted.org/packages/05/88/f0204d6e2f82e83d0d75a2940b8cb90df17c996b54dd77e6c42bdd6cb025/pythonwhat-2.29.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/07/25/ee8c38ae72d66b844ce8eb9711ba905dba21ca1a8a0c960057c41cd23337/pip-26.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/11/3c/8740f5b4e1bd57333e4f84265b9b6363da4f7cf70f5622dd1e2fde7a0bd5/alembic-1.20.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/1e/77/dc8c558f7593132cf8fefec57c4f60c83b16941c574ac5f619abb3ae7933/dill-0.4.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/2b/c0/1c8f2c8f1b03d3fe2fdd7962df8f5a744fe48c90b4c49615e4eb77d04141/pydantic_core-2.50.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
-      - pypi: https://files.pythonhosted.org/packages/46/d1/e73b6ad76f0b1fb7f23c35c6d95dbc506a9c8804f43dda8cb5b0fa6331fd/dill-0.3.9-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/5a/09/a9ef8d5fe4b08bfd0dd133084deefcffc4b2a37a9ca35a22b48622d59262/markdown2-2.4.13-py2.py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/44/08/44eddff11fcd9430f6c238af32f11df0ccf09e02a4789cc77815c4228aab/pythonwhat-2.30.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/62/08/2e968a78a302e56c6d07a7ad2f63cfa8246427e477d0152ad8a592920426/certipy-0.2.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/72/b8/b864503789ef5c58597d2a7b4adbee62c26440ab1e682581fc6838df8947/pydantic-2.14.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/7e/72/307bf167d9dd71d649915aed6e110ceda964c15cd8208aadddc10dfbc8ad/jupyterhub-5.5.5-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/84/37/0a13c83ccf5365b8e08ea572dfbc04b8cb87cadd359b2451a567f5248878/markdown2-2.5.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/a0/b2/80d02cc022dd194163301e1a76cc8a559d63991fc39bf6ef34ec67a93893/sqlalchemy-2.1.8-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/e4/52/b7389f565e2d22c691ce36b4868305035ac5088eea255d4cec7815fe8c7a/protowhat-2.2.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ec/14/1c52a2a3ca612d77550fef0404a496f080bfd600cf4c7c6a2a8ab4be2dc6/pamela-1.2.0-py2.py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/f7/c3/5bd231dc45e988e4acdc3788645f946da99bed7691853e4fc9750c1ae0c2/protowhat-2.3.1-py3-none-any.whl
       linux-aarch64:
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/_openmp_mutex-4.5-20_gnu.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/argon2-cffi-bindings-26.1.0-py313h7b61869_1.conda
@@ -2443,20 +2443,20 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/webencodings-0.5.1-pyhd8ed1ab_3.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/websocket-client-1.9.2-pyh5ded981_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/zipp-4.1.0-pyhcf101f3_0.conda
-      - pypi: https://files.pythonhosted.org/packages/05/88/f0204d6e2f82e83d0d75a2940b8cb90df17c996b54dd77e6c42bdd6cb025/pythonwhat-2.29.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/07/25/ee8c38ae72d66b844ce8eb9711ba905dba21ca1a8a0c960057c41cd23337/pip-26.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/11/3c/8740f5b4e1bd57333e4f84265b9b6363da4f7cf70f5622dd1e2fde7a0bd5/alembic-1.20.1-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/46/d1/e73b6ad76f0b1fb7f23c35c6d95dbc506a9c8804f43dda8cb5b0fa6331fd/dill-0.3.9-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/5a/09/a9ef8d5fe4b08bfd0dd133084deefcffc4b2a37a9ca35a22b48622d59262/markdown2-2.4.13-py2.py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/1e/77/dc8c558f7593132cf8fefec57c4f60c83b16941c574ac5f619abb3ae7933/dill-0.4.1-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/44/08/44eddff11fcd9430f6c238af32f11df0ccf09e02a4789cc77815c4228aab/pythonwhat-2.30.1-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/62/08/2e968a78a302e56c6d07a7ad2f63cfa8246427e477d0152ad8a592920426/certipy-0.2.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/72/b8/b864503789ef5c58597d2a7b4adbee62c26440ab1e682581fc6838df8947/pydantic-2.14.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/7e/72/307bf167d9dd71d649915aed6e110ceda964c15cd8208aadddc10dfbc8ad/jupyterhub-5.5.5-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/84/37/0a13c83ccf5365b8e08ea572dfbc04b8cb87cadd359b2451a567f5248878/markdown2-2.5.3-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/b3/b8/936cb0d85a4082e902c7397db0f05c4372eac08372c8bd2d0b43088fcf17/pydantic_core-2.50.4-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/dd/fe/500d2be7429dd6452f587950b65111f50cacc1ad038a651aaff0c8617fb3/sqlalchemy-2.1.8-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl
       - pypi: https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/e4/52/b7389f565e2d22c691ce36b4868305035ac5088eea255d4cec7815fe8c7a/protowhat-2.2.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/ec/14/1c52a2a3ca612d77550fef0404a496f080bfd600cf4c7c6a2a8ab4be2dc6/pamela-1.2.0-py2.py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/f7/c3/5bd231dc45e988e4acdc3788645f946da99bed7691853e4fc9750c1ae0c2/protowhat-2.3.1-py3-none-any.whl
   r-notebook:
     channels:
     - url: https://conda.anaconda.org/conda-forge/
@@ -8926,16 +8926,6 @@ packages:
   run_exports: {}
   size: 24190
   timestamp: 1779159948016
-- pypi: https://files.pythonhosted.org/packages/05/88/f0204d6e2f82e83d0d75a2940b8cb90df17c996b54dd77e6c42bdd6cb025/pythonwhat-2.29.0-py3-none-any.whl
-  name: pythonwhat
-  version: 2.29.0
-  sha256: 684d137133d56ddecdd8307720d8ec3e4ecdc66992bd003a8948216580df2190
-  requires_dist:
-  - protowhat~=2.2.0
-  - markdown2~=2.4.13
-  - jinja2~=3.1.3
-  - asttokens~=2.4.1
-  - dill~=0.3.4
 - pypi: https://files.pythonhosted.org/packages/07/25/ee8c38ae72d66b844ce8eb9711ba905dba21ca1a8a0c960057c41cd23337/pip-26.3-py3-none-any.whl
   name: pip
   version: '26.3'
@@ -8952,6 +8942,14 @@ packages:
   - tomli ; python_full_version < '3.11'
   - tzdata ; extra == 'tz'
   requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/1e/77/dc8c558f7593132cf8fefec57c4f60c83b16941c574ac5f619abb3ae7933/dill-0.4.1-py3-none-any.whl
+  name: dill
+  version: 0.4.1
+  sha256: 1e1ce33e978ae97fcfcff5638477032b801c46c7c65cf717f95fbc2248f79a9d
+  requires_dist:
+  - objgraph>=1.7.2 ; extra == 'graph'
+  - gprof2dot>=2022.7.29 ; extra == 'profile'
+  requires_python: '>=3.9'
 - pypi: https://files.pythonhosted.org/packages/2b/c0/1c8f2c8f1b03d3fe2fdd7962df8f5a744fe48c90b4c49615e4eb77d04141/pydantic_core-2.50.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
   name: pydantic-core
   version: 2.50.4
@@ -8959,24 +8957,16 @@ packages:
   requires_dist:
   - typing-extensions>=4.16.0
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/46/d1/e73b6ad76f0b1fb7f23c35c6d95dbc506a9c8804f43dda8cb5b0fa6331fd/dill-0.3.9-py3-none-any.whl
-  name: dill
-  version: 0.3.9
-  sha256: 468dff3b89520b474c0397703366b7b95eebe6303f108adf9b19da1f702be87a
+- pypi: https://files.pythonhosted.org/packages/44/08/44eddff11fcd9430f6c238af32f11df0ccf09e02a4789cc77815c4228aab/pythonwhat-2.30.1-py3-none-any.whl
+  name: pythonwhat
+  version: 2.30.1
+  sha256: 7e141aaed630898009ae351ca80ea2f79fe159ec5dec6ec8cf8766005a1ef234
   requires_dist:
-  - objgraph>=1.7.2 ; extra == 'graph'
-  - gprof2dot>=2022.7.29 ; extra == 'profile'
-  requires_python: '>=3.8'
-- pypi: https://files.pythonhosted.org/packages/5a/09/a9ef8d5fe4b08bfd0dd133084deefcffc4b2a37a9ca35a22b48622d59262/markdown2-2.4.13-py2.py3-none-any.whl
-  name: markdown2
-  version: 2.4.13
-  sha256: 855bde5cbcceb9beda7c80efdf7f406c23e6079172c497fcfce22fdce998e892
-  requires_dist:
-  - pygments>=2.7.3 ; extra == 'all'
-  - wavedrom ; python_full_version >= '3.7' and extra == 'all'
-  - pygments>=2.7.3 ; extra == 'code-syntax-highlighting'
-  - wavedrom ; python_full_version >= '3.7' and extra == 'wavedrom'
-  requires_python: '>=3.5,<4'
+  - protowhat~=2.3.1
+  - markdown2~=2.5.3
+  - jinja2~=3.1.3
+  - asttokens~=2.4.1
+  - dill~=0.4.0
 - pypi: https://files.pythonhosted.org/packages/62/08/2e968a78a302e56c6d07a7ad2f63cfa8246427e477d0152ad8a592920426/certipy-0.2.3-py3-none-any.whl
   name: certipy
   version: 0.2.3
@@ -9040,6 +9030,18 @@ packages:
   - playwright ; extra == 'test'
   - virtualenv ; extra == 'test'
   requires_python: '>=3.8'
+- pypi: https://files.pythonhosted.org/packages/84/37/0a13c83ccf5365b8e08ea572dfbc04b8cb87cadd359b2451a567f5248878/markdown2-2.5.3-py3-none-any.whl
+  name: markdown2
+  version: 2.5.3
+  sha256: a8ebb7e84b8519c37bf7382b3db600f1798a22c245bfd754a1f87ca8d7ea63b3
+  requires_dist:
+  - pygments>=2.7.3 ; extra == 'all'
+  - wavedrom ; extra == 'all'
+  - latex2mathml ; python_full_version >= '3.9' and extra == 'all'
+  - pygments>=2.7.3 ; extra == 'code-syntax-highlighting'
+  - latex2mathml ; python_full_version >= '3.9' and extra == 'latex'
+  - wavedrom ; extra == 'wavedrom'
+  requires_python: '>=3.9,<4'
 - pypi: https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl
   name: annotated-types
   version: 0.8.0
@@ -9137,14 +9139,14 @@ packages:
   requires_dist:
   - typing-extensions>=4.15.0
   requires_python: '>=3.10'
-- pypi: https://files.pythonhosted.org/packages/e4/52/b7389f565e2d22c691ce36b4868305035ac5088eea255d4cec7815fe8c7a/protowhat-2.2.0-py3-none-any.whl
-  name: protowhat
-  version: 2.2.0
-  sha256: 97270075c0b437ba55b49c0ed04a07ef95d43577187ed1b3eac616a1444dce8f
-  requires_dist:
-  - markdown2==2.4.13
-  - jinja2~=3.1.2
 - pypi: https://files.pythonhosted.org/packages/ec/14/1c52a2a3ca612d77550fef0404a496f080bfd600cf4c7c6a2a8ab4be2dc6/pamela-1.2.0-py2.py3-none-any.whl
   name: pamela
   version: 1.2.0
   sha256: 27e543f1059bab1d7bc35b322d97705b4653869d1a06fe867d8c2b5206ed9d28
+- pypi: https://files.pythonhosted.org/packages/f7/c3/5bd231dc45e988e4acdc3788645f946da99bed7691853e4fc9750c1ae0c2/protowhat-2.3.1-py3-none-any.whl
+  name: protowhat
+  version: 2.3.1
+  sha256: 950bdd16d4b2d69af88b889c153b2db8a64847ef4634e49bca07e9306ac954e1
+  requires_dist:
+  - markdown2==2.5.3
+  - jinja2==3.1.3

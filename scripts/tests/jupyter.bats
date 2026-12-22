@@ -54,7 +54,10 @@ from pip._vendor.packaging.version import Version
 installed = Version(version("jupyterhub"))
 assert Version("5.5.5") <= installed < Version("6"), installed
 PY
-  python -m pip check
+  # The image overrides protowhat's exact jinja2 pin, the one conflict expected here.
+  conflicts=$(python -m pip check 2>&1 | grep -v -e "^No broken requirements" -e "^protowhat .* has requirement jinja2==3.1.3," || true)
+  echo "$conflicts"
+  [[ -z "$conflicts" ]]
   jupyterhub-singleuser --help
 }
 
