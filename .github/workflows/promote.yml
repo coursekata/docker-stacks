@@ -140,33 +140,35 @@ jobs:
             printf '%s\n' '`release-manifest.json` records every source digest, platform digest, and replaced `latest` digest. The R package records came from the same candidate run.'
           } > release-notes.md
 
-          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            tag_sha=$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/tags/${tag}" --jq .object.sha)
-            if [[ "$tag_sha" != "$head_sha" ]]; then
-              echo "::error::Release tag $tag points to $tag_sha, not $head_sha."
+          releases=$(gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100")
+          release=$(jq --arg tag "$tag" 'map(select(.tag_name == $tag)) | first // empty' <<< "$releases")
+          if [[ -z "$release" ]]; then
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$head_sha" --draft \
+              --title "Docker environment $date" --notes-file release-notes.md \
+              release-manifest.json
+          else
+            is_draft=$(jq -r .draft <<< "$release")
+            if [[ "$is_draft" == "true" ]]; then
+              # A draft has no tag until it is published.
+              release_sha=$(jq -r .target_commitish <<< "$release")
+            else
+              release_sha=$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/tags/${tag}" --jq .object.sha)
+            fi
+            if [[ "$release_sha" != "$head_sha" ]]; then
+              echo "::error::Release $tag belongs to $release_sha, not $head_sha."
               exit 1
             fi
-
-            previous_dir="$RUNNER_TEMP/previous-release"
-            mkdir -p "$previous_dir"
-            if gh release download "$tag" --repo "$GITHUB_REPOSITORY" \
-              --pattern release-manifest.json --dir "$previous_dir"; then
-              jq --slurpfile previous "$previous_dir/release-manifest.json" '
-                if .candidate_run.head_sha == $previous[0].candidate_run.head_sha
-                then .
-                else error("existing release manifest belongs to another commit")
-                end
-                | reduce (.images | keys[]) as $image (.;
-                    .images[$image].stable.latest_digest_before =
-                      $previous[0].images[$image].stable.latest_digest_before)
-              ' release-manifest.json > release-manifest.merged.json
-              mv release-manifest.merged.json release-manifest.json
+            if [[ "$is_draft" != "true" ]]; then
+              echo "::notice::Release $tag is already published and cannot change."
+              exit 0
             fi
-            gh release edit "$tag" --repo "$GITHUB_REPOSITORY" \
-              --title "Docker environment $date" --notes-file release-notes.md
-          else
-            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$head_sha" \
-              --title "Docker environment $date" --notes-file release-notes.md
+            # Only the first attempt's manifest has the digests that `latest` pointed to before.
+            has_manifest=$(jq 'any(.assets[]; .name == "release-manifest.json")' <<< "$release")
+            if [[ "$has_manifest" != "true" ]]; then
+              echo "::error::Draft release $tag has no release-manifest.json."
+              exit 1
+            fi
           fi
-          gh release upload "$tag" --repo "$GITHUB_REPOSITORY" --clobber \
-            release-manifest.json "$RECORDS_DIR"/*.txt
+          gh release upload "$tag" --repo "$GITHUB_REPOSITORY" --clobber "$RECORDS_DIR"/*.txt
+          # Publishing locks the release's files.
+          gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false
