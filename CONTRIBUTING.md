@@ -162,7 +162,7 @@ Use `runtime` when the R, Python, Jupyter, or system runtime changed. Use `os-on
 
 The workflow rejects failed, non-`main`, or unrelated runs. It also checks the candidate commit, creation time, AMD64 and ARM64 manifests, and every stable dated tag before writing anything. During promotion it copies and verifies all six dated tags before moving `latest`. It never rebuilds an image and never moves the separate `hub` tag.
 
-A successful promotion creates `environment-YYYY-MM-DD` as a GitHub release. The attached manifest and R package records are the permanent release record.
+A successful promotion creates `environment-YYYY-MM-DD` as a GitHub release. The attached manifest and R package records are the permanent release record. If a promotion fails while publishing the release, run it again with the same inputs. Keep the draft release it left: its manifest is the only record of what `latest` pointed to before.
 
 The `docker-stacks` repository needs write access under **Manage Actions access** for every stable GHCR package. Connecting an existing package to the repository does not grant this access retroactively. Check this once when adding a package; the workflow's scoped `GITHUB_TOKEN` handles subsequent releases.
 
